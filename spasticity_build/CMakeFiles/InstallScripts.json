@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/navneeth/SpasmBurst/spasticity_build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -16,10 +16,10 @@ m.addForce(act)
 
 # Time/value knots (torque-like control to move the elbow fast)
 t = [0.00, 0.25, 0.50, 0.75, 1.50, 1.75, 2.00, 3.00]
-u = [0.00, 50.0, 50.0,  0.0,  0.0,  50.0, 0.0, 0.0]  # simple push/hold/release/push
+u = [0.00, 50.0, 50.0,  0.0,  0.0,  50.0, 0.0, 0.0]
 
-# GCVSpline(degree, N, times, values)
-func = osim.GCVSpline(3, len(t), t, u)
+# GCVSpline signature in Python: (degree, N, times, values, name[, smoothness])
+func = osim.GCVSpline(3, len(t), t, u, "elbow_drive")
 
 pc = osim.PrescribedController()
 pc.addActuator(act)

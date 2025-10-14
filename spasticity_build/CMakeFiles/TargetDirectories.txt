@@ -1,0 +1,7 @@
+/home/navneeth/SpasmBurst/spasticity_build/CMakeFiles/ReflexControllersPlugin.dir
+/home/navneeth/SpasmBurst/spasticity_build/CMakeFiles/edit_cache.dir
+/home/navneeth/SpasmBurst/spasticity_build/CMakeFiles/rebuild_cache.dir
+/home/navneeth/SpasmBurst/spasticity_build/CMakeFiles/list_install_components.dir
+/home/navneeth/SpasmBurst/spasticity_build/CMakeFiles/install.dir
+/home/navneeth/SpasmBurst/spasticity_build/CMakeFiles/install/local.dir
+/home/navneeth/SpasmBurst/spasticity_build/CMakeFiles/install/strip.dir
